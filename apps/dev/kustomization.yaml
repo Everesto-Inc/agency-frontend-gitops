@@ -4,4 +4,4 @@ namespace: dev-agency-frontend
 resources: [deployment.yaml, service.yaml, externalsecret.yaml, ingress.yaml]   # namespace, quota, network policy: platform (gitops-backstage)
 images:
   - name: ghcr.io/everesto-inc/agency-frontend
-    newTag: sha-592f11e   # changed by "Deploy" in Backstage — then Sync in ArgoCD
+    newTag: sha-17755c1   # changed by "Deploy" in Backstage — then Sync in ArgoCD
