@@ -8,7 +8,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-    - host: agency-dev.everesto.live
+    - host: agency.everesto.live
       http:
         paths:
           - path: /
